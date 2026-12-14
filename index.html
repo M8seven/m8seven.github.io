@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- site-verification -->
+<title>Valentino Paulon - Security Researcher</title>
+<meta name="description" content="Valentino Paulon is a security researcher working on privilege escalation and source-level vulnerability research. Reporter of CVE-2026-11837, CVE-2026-12080 and CVE-2026-47854.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://m8seven.github.io/">
+<meta name="author" content="Valentino Paulon">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Valentino Paulon - Security Researcher">
+<meta property="og:description" content="Valentino Paulon is a security researcher working on privilege escalation and source-level vulnerability research. Reporter of CVE-2026-11837, CVE-2026-12080 and CVE-2026-47854.">
+<meta property="og:url" content="https://m8seven.github.io/">
+<meta property="og:locale" content="en_US">
+<meta property="profile:first_name" content="Valentino">
+<meta property="profile:last_name" content="Paulon">
+<meta property="profile:username" content="M8seven">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://m8seven.github.io/",
+  "name": "Valentino Paulon - Security Researcher",
+  "dateModified": "2026-12-14",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Valentino Paulon",
+    "alternateName": "M8seven",
+    "url": "https://m8seven.github.io/",
+    "jobTitle": "Security Researcher",
+    "description": "Valentino Paulon is a security researcher working on privilege escalation and source-level vulnerability research. Reporter of CVE-2026-11837, CVE-2026-12080 and CVE-2026-47854.",
+    "knowsAbout": [
+      "Vulnerability research",
+      "Privilege escalation",
+      "Source code security review",
+      "Coordinated vulnerability disclosure",
+      "Cloud agent security"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "VMbridge",
+      "url": "https://vmbridge.dev/"
+    },
+    "sameAs": [
+      "https://github.com/M8seven",
+      "https://www.linkedin.com/in/valentino-paulon-738356367/"
+    ]
+  }
+}
+</script>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #444444;
+  --link: #0b4f9c;
+  --rule: #c8c8c8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #bdbdbd;
+    --link: #8ab4f8;
+    --rule: #3a3a3a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+main, footer {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+main { padding-top: 3rem; }
+h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+h2 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  margin: 2.75rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+p { margin: 0 0 1rem; }
+.tagline {
+  color: var(--muted);
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+ul { margin: 0; padding: 0; list-style: none; }
+li { margin: 0 0 1.4rem; }
+.links { margin: 0.2rem 0 0; color: var(--muted); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.95em;
+  overflow-wrap: anywhere;
+}
+.id { font-weight: 700; font-size: 1.05em; }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.elsewhere li { margin-bottom: 0.4rem; }
+footer {
+  color: var(--muted);
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+  margin-top: 3rem;
+}
+footer p { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Valentino Paulon</h1>
+<p class="tagline">Security researcher. Privilege escalation, cloud-agent security and source-level vulnerability research.</p>
+<p>I look for exploitable bugs in widely used open-source software and report them through coordinated disclosure. My method is systematic variant analysis on recent security patches, plus source review in Go, Python, C and C++. I also build AI products and ship full-stack software.</p>
+</header>
+
+<section id="vulnerabilities">
+<h2>Vulnerabilities</h2>
+<ul>
+<li>
+<p><code class="id">CVE-2026-11837</code> - ansible.posix <code>authorized_key</code> module. Local privilege escalation through a symlink-following chown. Reported by me, credited by Red Hat.</p>
+<p class="links"><a href="https://access.redhat.com/security/cve/CVE-2026-11837" rel="noopener">Red Hat record</a> - <a href="https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key" rel="noopener">Writeup</a></p>
+</li>
+<li>
+<p><code class="id">CVE-2026-12080</code> - QEMU Guest Agent, <code>guest-ssh-add-authorized-keys</code>. Local privilege escalation through symlink following. Reported by me, credited by Red Hat.</p>
+<p class="links"><a href="https://access.redhat.com/security/cve/CVE-2026-12080" rel="noopener">Red Hat record</a> - <a href="https://github.com/M8seven/cve-2026-12080-qemu-guest-agent-authorized-keys" rel="noopener">Writeup</a></p>
+</li>
+<li>
+<p><code class="id">CVE-2026-47854</code> - SaltStack Salt, <code>ssh.set_auth_key</code>. Local privilege escalation through a symlink-following write and chown. Reported by me, credited by Salt Project.</p>
+<p class="links"><a href="https://www.cve.org/CVERecord?id=CVE-2026-47854" rel="noopener">CVE record</a> - <a href="https://saltproject.io/blog/advisory-3006-31-3007-18-3008-6" rel="noopener">Advisory</a></p>
+</li>
+<li>
+<p><code class="id">CVE-2026-22874</code> - Gitea webhook and migration allow-list. Incomplete SSRF protection. Contributor credit on the Gitea advisory.</p>
+<p class="links"><a href="https://github.com/go-gitea/gitea/security/advisories/GHSA-2r5c-gw76-rh3w" rel="noopener">Advisory</a> - <a href="https://github.com/M8seven/cve-2026-22874-gitea-ssrf-allowlist" rel="noopener">Writeup</a></p>
+</li>
+</ul>
+</section>
+
+<section id="publications">
+<h2>Publications</h2>
+<ul>
+<li>
+<p>Captive Portal Security Analysis. Weak identity binding in MAC-based captive-portal authentication, with MITRE ATT&amp;CK mapping and mitigations.</p>
+<p class="links"><a href="https://doi.org/10.5281/zenodo.19061528" rel="noopener">DOI 10.5281/zenodo.19061528</a> - <a href="https://github.com/M8seven/captive-portal-security-analysis" rel="noopener">Repository</a></p>
+</li>
+<li>
+<p>Cross-Provider Fact Mesh. Zero-cost claim verification for multi-LLM systems. Defensive publication.</p>
+<p class="links"><a href="https://doi.org/10.5281/zenodo.19061105" rel="noopener">DOI 10.5281/zenodo.19061105</a> - <a href="https://github.com/M8seven/cross-provider-fact-mesh" rel="noopener">Repository</a></p>
+</li>
+<li>
+<p>The <code>/finish</code> Protocol. A two-phase end-of-session system for agentic coding assistants.</p>
+<p class="links"><a href="https://doi.org/10.5281/zenodo.19061530" rel="noopener">DOI 10.5281/zenodo.19061530</a> - <a href="https://github.com/M8seven/claude-code-finish-protocol" rel="noopener">Repository</a></p>
+</li>
+</ul>
+</section>
+
+<section id="software">
+<h2>Software</h2>
+<ul>
+<li>
+<p>OneAnswerAI. An app for iOS and Android that queries several AI models in parallel and reconciles their outputs into a single answer.</p>
+<p class="links"><a href="https://one-answer-ai.com/" rel="noopener">one-answer-ai.com</a></p>
+</li>
+<li>
+<p><code>fixes-that-work</code>. Tested, documented solutions to real networking and macOS problems.</p>
+<p class="links"><a href="https://github.com/M8seven/fixes-that-work" rel="noopener">Repository</a></p>
+</li>
+</ul>
+</section>
+
+<section id="consulting">
+<h2>Consulting</h2>
+<p>I take consulting work through VMbridge, the studio I co-founded: code security review, cloud and infrastructure assessment, and targeted vulnerability research. Remote-first, project-based.</p>
+<p>Contact: <a href="mailto:m87@vmbridge.dev">m87@vmbridge.dev</a> - <a href="https://vmbridge.dev/" rel="noopener">vmbridge.dev</a></p>
+</section>
+
+<section id="elsewhere">
+<h2>Elsewhere</h2>
+<ul class="elsewhere">
+<li>GitHub: <a href="https://github.com/M8seven" rel="me noopener">github.com/M8seven</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/valentino-paulon-738356367/" rel="me noopener">LinkedIn</a></li>
+<li>VMbridge: <a href="https://vmbridge.dev/" rel="me noopener">vmbridge.dev</a></li>
+</ul>
+</section>
+</main>
+<footer>
+<p>Valentino Paulon, 2026.</p>
+</footer>
+</body>
+</html>
